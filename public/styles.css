@@ -426,11 +426,11 @@ html[dir="rtl"] .notes > div { text-align: right; }
 
 /* Responsive */
 @media (max-width: 760px) {
-  .top { justify-content: center; gap: 10px; }
+  .top { justify-content: space-between; gap: 10px; align-items: center; }
   .logo-hand { font-size: 22px; }
   .logo-img { width: 34px; height: 34px; }
-  .nav { gap: 12px; font-size: 16px; width: 100%; justify-content: center; }
-  .top-right { width: 100%; justify-content: center; }
+  .nav { flex-basis: 100%; gap: 10px 14px; font-size: 15px; justify-content: center; order: 3; }
+  .top-right { order: 2; }
   .resources { gap: 10px 24px; }
   .resource { font-size: 22px; }
   .by span { white-space: normal; }
