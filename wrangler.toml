@@ -9,7 +9,6 @@ binding = "ASSETS"
 # Auto-provisioned by the "Deploy to Cloudflare" button.
 [[kv_namespaces]]
 binding = "CONTENT"
-id = "placeholder-kv-id"
 
 # Secrets (set during deploy via .dev.vars.example):
 # ADMIN_USERNAME, ADMIN_PASSWORD

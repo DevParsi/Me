@@ -17,13 +17,7 @@ npm run dev
 
 Visit `/admin/` on your deployed site. Log in with the `ADMIN_USERNAME` and `ADMIN_PASSWORD` secrets (both are prompted during deploy).
 
-To enable saving content changes, create a KV namespace and bind it as `CONTENT`:
-
-```bash
-npx wrangler kv namespace create CONTENT
-```
-
-Then uncomment the `[[kv_namespaces]]` block in `wrangler.toml`, paste the namespace id, and redeploy.
+The KV namespace for `CONTENT` is created automatically. Wrangler 4.45 or later creates it locally for `wrangler dev`, and the Deploy to Cloudflare button creates it when you deploy.
 
 Set secrets:
 
@@ -34,7 +28,7 @@ npx wrangler secret put ADMIN_PASSWORD
 
 ## Content
 
-Site content is stored in Cloudflare KV (when configured) and editable from the admin panel. The footer is fixed.
+Site content is stored in Cloudflare KV (auto-provisioned) and editable from the admin panel. The footer is fixed.
 
 ## License
 
