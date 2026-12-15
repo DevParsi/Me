@@ -55,7 +55,7 @@ async function handleContent(request, env) {
     if (env.CONTENT) {
       const v = await env.CONTENT.get('content');
       if (v) {
-        try { return json(JSON.parse(v)); } catch {}
+        try { return json({ content: JSON.parse(v) }); } catch {}
       }
     }
     return json({ ok: true, content: null });
