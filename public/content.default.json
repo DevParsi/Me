@@ -78,10 +78,10 @@
     "copy": "Copy citation"
   },
   "fa": {
-    "title": "آرشیا محبی — DevParsi",
-    "name": "آرشیا محبی",
+    "title": "عرشیا محبی — DevParsi",
+    "name": "عرشیا محبی",
     "subtitle": "𝐃𝐞𝐯𝐏𝐚𝐫𝐬𝐢 · ساختن چیزها به صورت باز",
-    "byline": "آرشیا محبی",
+    "byline": "عرشیا محبی",
     "role1": "توسعه‌دهنده",
     "role2": "طراح",
     "role3": "علاقه‌مند به متن‌باز",
@@ -150,9 +150,9 @@
     "resumeSkillsTitle": "مهارت‌ها",
     "resumeSkills": "HTML · CSS · JavaScript · React · TypeScript · Node.js · دسترسی‌پذیری",
     "resumeDownload": "دانلود PDF",
-    "heroTitle": "آرشیا <em>محبی<svg viewBox=\"0 0 200 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><ellipse cx=\"100\" cy=\"50\" rx=\"96\" ry=\"44\"/></svg></em>",
+    "heroTitle": "عرشیا <em>محبی<svg viewBox=\"0 0 200 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><ellipse cx=\"100\" cy=\"50\" rx=\"96\" ry=\"44\"/></svg></em>",
     "closing": "با رشد من، بهترین کارها آنهایی هستند که <i>کمترین تصمیم</i> را می‌گیرند.",
-    "cite": "@article{mohebi2026portfolio,\n  title  = {آرشیا محبی: پورتفولیو},\n  author = {آرشیا محبی},\n  year   = {2026}\n}",
+    "cite": "@article{mohebi2026portfolio,\n  title  = {عرشیا محبی: پورتفولیو},\n  author = {عرشیا محبی},\n  year   = {2026}\n}",
     "copy": "کپی ارجاع"
   }
 }

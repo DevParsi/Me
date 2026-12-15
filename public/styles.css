@@ -45,7 +45,8 @@ p { margin: 0; }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  gap: 12px;
+  flex-wrap: wrap;
   flex-shrink: 0;
 }
 .logo-hand {
@@ -92,7 +93,7 @@ p { margin: 0; }
 h1 {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(48px, 10vw, 120px);
+  font-size: clamp(34px, 10vw, 120px);
   line-height: .95;
   margin: 0;
   letter-spacing: -.03em;
@@ -422,3 +423,39 @@ html[dir="rtl"] .top { flex-direction: row-reverse; }
 html[dir="rtl"] .notes, html[dir="rtl"] .panels { text-align: right; }
 html[dir="rtl"] .text { text-align: right; }
 html[dir="rtl"] .notes > div { text-align: right; }
+
+/* Responsive */
+@media (max-width: 760px) {
+  .top { justify-content: center; gap: 10px; }
+  .logo-hand { font-size: 22px; }
+  .logo-img { width: 34px; height: 34px; }
+  .nav { gap: 12px; font-size: 16px; width: 100%; justify-content: center; }
+  .top-right { width: 100%; justify-content: center; }
+  .resources { gap: 10px 24px; }
+  .resource { font-size: 22px; }
+  .by span { white-space: normal; }
+  .notes, .panels { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: 52px 72px; }
+  .hero .sub { margin-top: 20px; }
+  .hero .by { margin-top: 20px; }
+  .hero .resources { margin-top: 24px; }
+}
+@media (max-width: 480px) {
+  body { font-size: 16px; padding-inline: 14px; }
+  .w { max-width: 100%; }
+  h1 { font-size: clamp(30px, 11vw, 48px); }
+  .sub { font-size: clamp(16px, 4vw, 22px); }
+  .resource { font-size: 20px; }
+  .resources { gap: 8px 16px; }
+  .nav { gap: 8px 12px; font-size: 15px; }
+  .cite pre { font-size: 12px; padding: 10px 12px; }
+  .card { padding: 16px; }
+  .page { padding-block: 24px 60px; }
+}
+@media (max-width: 360px) {
+  .logo-hand { font-size: 20px; }
+  .nav { font-size: 14px; gap: 6px 10px; }
+  .resources { flex-direction: column; align-items: center; gap: 6px; }
+  .resource { font-size: 18px; }
+}
+html, body { overflow-x: hidden; max-width: 100%; }
