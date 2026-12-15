@@ -6,9 +6,10 @@ compatibility_date = "2024-11-01"
 directory = "./public"
 binding = "ASSETS"
 
-# Optional: create a KV namespace for editable content:
-#   npx wrangler kv namespace create CONTENT
-# then uncomment and paste the id below.
-# [[kv_namespaces]]
-# binding = "CONTENT"
-# id = "YOUR_KV_NAMESPACE_ID"
+# Auto-provisioned by the "Deploy to Cloudflare" button.
+[[kv_namespaces]]
+binding = "CONTENT"
+id = "placeholder-kv-id"
+
+# Secrets (set during deploy via .dev.vars.example):
+# ADMIN_USERNAME, ADMIN_PASSWORD

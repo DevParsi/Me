@@ -4,6 +4,7 @@
   const loginView = document.getElementById('login-view');
   const editorView = document.getElementById('editor-view');
   const loginForm = document.getElementById('login-form');
+  const usernameInput = document.getElementById('username');
   const pw = document.getElementById('pw');
   const loginErr = document.getElementById('login-err');
   const kvWarn = document.getElementById('kv-warn');
@@ -49,7 +50,7 @@
     const r = await fetch('/api/auth/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password: pw.value }),
+      body: JSON.stringify({ username: usernameInput ? usernameInput.value : '', password: pw.value }),
     });
     const d = await r.json();
     if (d && d.ok) { pw.value = ''; showEditor(); }

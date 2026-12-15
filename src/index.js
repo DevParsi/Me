@@ -18,9 +18,13 @@ async function handleAuth(request, env) {
   if (url.pathname === '/api/auth/login' && request.method === 'POST') {
     let body;
     try { body = await request.json(); } catch { body = {}; }
+    const username = (body && body.username) || '';
     const pw = (body && body.password) || '';
     if (!env.ADMIN_PASSWORD || pw !== env.ADMIN_PASSWORD) {
-      return json({ ok: false, error: 'invalid password' }, 401);
+      return json({ ok: false, error: 'invalid credentials' }, 401);
+    }
+    if (env.ADMIN_USERNAME && username !== env.ADMIN_USERNAME) {
+      return json({ ok: false, error: 'invalid credentials' }, 401);
     }
     const token = env.ADMIN_PASSWORD;
     return json({ ok: true }, 200, {

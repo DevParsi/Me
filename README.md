@@ -15,7 +15,7 @@ npm run dev
 
 ## Admin panel
 
-Visit `/admin/` on your deployed site. Log in with the `ADMIN_PASSWORD` secret.
+Visit `/admin/` on your deployed site. Log in with the `ADMIN_USERNAME` and `ADMIN_PASSWORD` secrets (both are prompted during deploy).
 
 To enable saving content changes, create a KV namespace and bind it as `CONTENT`:
 
@@ -28,6 +28,7 @@ Then uncomment the `[[kv_namespaces]]` block in `wrangler.toml`, paste the names
 Set secrets:
 
 ```bash
+npx wrangler secret put ADMIN_USERNAME
 npx wrangler secret put ADMIN_PASSWORD
 ```
 
