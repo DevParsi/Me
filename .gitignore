@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.png
+!public/Logo/*.png
+.DS_Store

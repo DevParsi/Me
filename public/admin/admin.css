@@ -1,0 +1,33 @@
+:root {
+  --bg: #0a0c10;
+  --bg-elev: #12151c;
+  --ink: #e6e9ef;
+  --muted: #9aa3b2;
+  --hair: #222833;
+  --accent: #22d3ee;
+  --danger: #f87171;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 80px; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.bar h1 { margin: 0; font-size: 22px; }
+.bar-right { display: flex; gap: 12px; align-items: center; }
+.bar a { color: var(--accent); text-decoration: none; font-size: 14px; }
+.card { background: var(--bg-elev); border: 1px solid var(--hair); border-radius: 10px; padding: 24px; }
+.card h2 { margin: 0 0 8px; font-size: 18px; }
+.muted { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+.actions { display: flex; gap: 8px; }
+.btn { padding: 8px 14px; border: 1.5px solid var(--accent); border-radius: 6px; background: var(--accent); color: #001018; font: 600 14px Inter, sans-serif; cursor: pointer; }
+.btn:hover { opacity: .9; }
+.btn-ghost { background: none; color: var(--ink); border-color: var(--hair); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+input { width: 100%; padding: 10px 12px; border: 1px solid var(--hair); border-radius: 6px; background: var(--bg); color: var(--ink); font: 14px Inter, sans-serif; margin-bottom: 12px; }
+textarea { width: 100%; min-height: 60vh; padding: 12px; border: 1px solid var(--hair); border-radius: 6px; background: #05070a; color: #d6e0ea; font: 13px/1.5 'JetBrains Mono', monospace; resize: vertical; }
+.err { color: var(--danger); font-size: 14px; margin-top: 8px; }
+.warn { color: #fbbf24; font-size: 14px; margin-top: 8px; }
+.msg { font-size: 14px; margin-top: 8px; }
+.msg.ok { color: #4ade80; }
+.msg.fail { color: var(--danger); }
+code { font-family: 'JetBrains Mono', monospace; font-size: 13px; }

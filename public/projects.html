@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-i18n="title">Arshia Mohebi — DevParsi</title>
-  <meta name="description" content="About Arshia Mohebi (DevParsi)." />
+  <meta name="description" content="Projects by Arshia Mohebi (DevParsi)." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cookie&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Vazirmatn:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:," />
 </head>
@@ -33,43 +33,49 @@
       <span class="logo-hand"><img class="logo-img" src="Logo/7C952937-66BB-4C1D-A6F6-BE9024AA9BE1.png" alt="DevParsi logo" /><span class="logo-name" data-i18n="name">Arshia Mohebi</span></span>
       <nav class="nav" aria-label="Main">
         <a href="index.html" data-i18n="navHome">Home</a>
-        <a href="about.html" class="active" data-i18n="navAbout">About</a>
-        <a href="projects.html" data-i18n="navProjects">Projects</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="projects.html" class="active" data-i18n="navProjects">Projects</a>
         <a href="blog.html" data-i18n="navBlog">Blog</a>
         <a href="contact.html" data-i18n="navContact">Contact</a>
         <a href="resume.html" data-i18n="navResume">Resume</a>
       </nav>
       <span class="top-right">
+        <a class="admin-link" href="/admin/" aria-label="Admin">Admin</a>
         <button class="lang-btn" id="lang-btn" type="button" aria-label="Change language">FA</button>
-        <span class="top-mark" aria-hidden="true">
-          <span class="sq sq-red"></span><span class="sq sq-green"></span>
-          <span class="sq sq-blue"></span><span class="sq sq-yellow"></span>
-        </span>
       </span>
     </div>
 
     <main class="page">
-      <h2><span data-i18n="about">About me</span></h2>
-      <div class="text">
-        <p data-i18n="aboutP1">I am a developer who cares about clean code, accessibility, and shipping things that work.</p>
-        <p data-i18n="aboutP2">I enjoy working in the open, learning from communities, and building tools that help others move faster.</p>
+      <h2><span data-i18n="projects">Projects</span></h2>
+      <div class="card">
+        <h3 data-i18n="p1title">Project One</h3>
+        <p data-i18n="p1desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p1tags">JavaScript · React</p>
       </div>
-
-      <h2><span data-i18n="approach">Approach</span></h2>
-      <div class="text">
-        <p data-i18n="approachP">Start with the user. Keep it simple and accessible. Ship, measure, improve.</p>
+      <div class="card">
+        <h3 data-i18n="p2title">Project Two</h3>
+        <p data-i18n="p2desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p2tags">Node.js · API</p>
       </div>
-
-      <h2><span data-i18n="skills">Skills</span></h2>
-      <div class="panels">
-        <div class="panel">
-          <h3 data-i18n="frontend">Frontend</h3>
-          <p class="lg" data-i18n="frontendList">HTML · CSS · JavaScript · React · TypeScript · Accessibility</p>
-        </div>
-        <div class="panel">
-          <h3 data-i18n="backend">Backend</h3>
-          <p class="lg" data-i18n="backendList">Node.js · APIs · databases · cloud platforms</p>
-        </div>
+      <div class="card">
+        <h3 data-i18n="p3title">Project Three</h3>
+        <p data-i18n="p3desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p3tags">CSS · Accessibility</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="p4title">Project Four</h3>
+        <p data-i18n="p4desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p4tags">TypeScript · Tooling</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="p5title">Project Five</h3>
+        <p data-i18n="p5desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p5tags">Open source</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="p6title">Project Six</h3>
+        <p data-i18n="p6desc">A short description of the project. What it does and why it matters.</p>
+        <p class="tags" data-i18n="p6tags">Design · UI</p>
       </div>
     </main>
 

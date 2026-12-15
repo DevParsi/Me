@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-i18n="title">Arshia Mohebi — DevParsi</title>
-  <meta name="description" content="Resume of Arshia Mohebi (DevParsi)." />
+  <meta name="description" content="Blog by Arshia Mohebi (DevParsi)." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cookie&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Vazirmatn:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:," />
 </head>
@@ -35,43 +35,35 @@
         <a href="index.html" data-i18n="navHome">Home</a>
         <a href="about.html" data-i18n="navAbout">About</a>
         <a href="projects.html" data-i18n="navProjects">Projects</a>
-        <a href="blog.html" data-i18n="navBlog">Blog</a>
+        <a href="blog.html" class="active" data-i18n="navBlog">Blog</a>
         <a href="contact.html" data-i18n="navContact">Contact</a>
-        <a href="resume.html" class="active" data-i18n="navResume">Resume</a>
+        <a href="resume.html" data-i18n="navResume">Resume</a>
       </nav>
       <span class="top-right">
+        <a class="admin-link" href="/admin/" aria-label="Admin">Admin</a>
         <button class="lang-btn" id="lang-btn" type="button" aria-label="Change language">FA</button>
-        <span class="top-mark" aria-hidden="true">
-          <span class="sq sq-red"></span><span class="sq sq-green"></span>
-          <span class="sq sq-blue"></span><span class="sq sq-yellow"></span>
-        </span>
       </span>
     </div>
 
     <main class="page">
-      <h2><span data-i18n="resume">Resume</span></h2>
-      <div class="resume-section">
-        <h3 data-i18n="resumeSummaryTitle">Summary</h3>
-        <p data-i18n="resumeSummary">Developer and designer who cares about clean code, accessibility, and shipping things that work.</p>
+      <h2><span data-i18n="blog">Blog</span></h2>
+      <div class="text"><p data-i18n="blogIntro">Notes on code, design, and learning in the open.</p></div>
+
+      <div class="post">
+        <h3 data-i18n="post1title">First post</h3>
+        <div class="date" data-i18n="post1date">2026-01-01</div>
+        <p data-i18n="post1excerpt">A short excerpt of the first post.</p>
       </div>
-      <div class="resume-section">
-        <h3 data-i18n="resumeExperienceTitle">Experience</h3>
-        <ul>
-          <li data-i18n="exp1">Developer — building things in the open (2024–present)</li>
-          <li data-i18n="exp2">Designer — UI and accessibility (2022–2024)</li>
-        </ul>
+      <div class="post">
+        <h3 data-i18n="post2title">Second post</h3>
+        <div class="date" data-i18n="post2date">2026-02-01</div>
+        <p data-i18n="post2excerpt">A short excerpt of the second post.</p>
       </div>
-      <div class="resume-section">
-        <h3 data-i18n="resumeEducationTitle">Education</h3>
-        <ul>
-          <li data-i18n="edu1">B.Sc. in Computer Science</li>
-        </ul>
+      <div class="post">
+        <h3 data-i18n="post3title">Third post</h3>
+        <div class="date" data-i18n="post3date">2026-03-01</div>
+        <p data-i18n="post3excerpt">A short excerpt of the third post.</p>
       </div>
-      <div class="resume-section">
-        <h3 data-i18n="resumeSkillsTitle">Skills</h3>
-        <p data-i18n="resumeSkills">HTML · CSS · JavaScript · React · TypeScript · Node.js · Accessibility</p>
-      </div>
-      <p><a class="btn" href="#" data-i18n="resumeDownload">Download PDF</a></p>
     </main>
 
     <footer class="site-footer">

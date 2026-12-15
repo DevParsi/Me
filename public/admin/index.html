@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — DevParsi Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="bar">
+      <h1>Admin Panel</h1>
+      <div class="bar-right">
+        <a href="/" target="_blank" rel="noopener">View site</a>
+        <button id="logout" type="button" class="btn btn-ghost">Log out</button>
+      </div>
+    </header>
+
+    <section id="login-view" class="card">
+      <h2>Log in</h2>
+      <p class="muted">Enter the admin password set in <code>ADMIN_PASSWORD</code>.</p>
+      <form id="login-form">
+        <input id="pw" type="password" placeholder="Password" autocomplete="current-password" required />
+        <button type="submit" class="btn">Log in</button>
+      </form>
+      <p id="login-err" class="err" hidden>Invalid password.</p>
+      <p id="kv-warn" class="warn" hidden>KV is not configured: content changes cannot be saved. See README.</p>
+    </section>
+
+    <section id="editor-view" class="card" hidden>
+      <div class="row">
+        <h2>Content (JSON)</h2>
+        <div class="actions">
+          <button id="load-defaults" type="button" class="btn btn-ghost">Reset to defaults</button>
+          <button id="save" type="button" class="btn">Save</button>
+        </div>
+      </div>
+      <p class="muted">Edit the bilingual content object below. Footer is fixed and not editable here. Structure: <code>{ "en": {...}, "fa": {...} }</code>.</p>
+      <textarea id="content" spellcheck="false"></textarea>
+      <p id="save-msg" class="msg" hidden></p>
+    </section>
+  </div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

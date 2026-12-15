@@ -1,0 +1,14 @@
+name = "devparsi-site"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Optional: create a KV namespace for editable content:
+#   npx wrangler kv namespace create CONTENT
+# then uncomment and paste the id below.
+# [[kv_namespaces]]
+# binding = "CONTENT"
+# id = "YOUR_KV_NAMESPACE_ID"
