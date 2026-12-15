@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="title">Arshia Mohebi — DevParsi</title>
+  <meta name="description" content="Blog by Arshia Mohebi (DevParsi)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cookie&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Vazirmatn:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/>
+      </filter>
+      <linearGradient id="lg" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#ffc42e"/>
+        <stop offset=".2" stop-color="#ff8a2a"/>
+        <stop offset=".45" stop-color="#ff4d8d"/>
+        <stop offset=".7" stop-color="#7a4dff"/>
+        <stop offset="1" stop-color="#22c3f3"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="w">
+    <div class="top">
+      <span class="logo-hand"><img class="logo-img" src="Logo/7C952937-66BB-4C1D-A6F6-BE9024AA9BE1.png" alt="DevParsi logo" /><span class="logo-name" data-i18n="name">Arshia Mohebi</span></span>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="about.html" data-i18n="navAbout">About</a>
+        <a href="projects.html" data-i18n="navProjects">Projects</a>
+        <a href="blog.html" class="active" data-i18n="navBlog">Blog</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+        <a href="resume.html" data-i18n="navResume">Resume</a>
+      </nav>
+      <span class="top-right">
+        <button class="lang-btn" id="lang-btn" type="button" aria-label="Change language">FA</button>
+        <span class="top-mark" aria-hidden="true">
+          <span class="sq sq-red"></span><span class="sq sq-green"></span>
+          <span class="sq sq-blue"></span><span class="sq sq-yellow"></span>
+        </span>
+      </span>
+    </div>
+
+    <main class="page">
+      <h2><span data-i18n="blog">Blog</span></h2>
+      <div class="text"><p data-i18n="blogIntro">Notes on code, design, and learning in the open.</p></div>
+
+      <div class="post">
+        <h3 data-i18n="post1title">First post</h3>
+        <div class="date" data-i18n="post1date">2026-01-01</div>
+        <p data-i18n="post1excerpt">A short excerpt of the first post.</p>
+      </div>
+      <div class="post">
+        <h3 data-i18n="post2title">Second post</h3>
+        <div class="date" data-i18n="post2date">2026-02-01</div>
+        <p data-i18n="post2excerpt">A short excerpt of the second post.</p>
+      </div>
+      <div class="post">
+        <h3 data-i18n="post3title">Third post</h3>
+        <div class="date" data-i18n="post3date">2026-03-01</div>
+        <p data-i18n="post3excerpt">A short excerpt of the third post.</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer">𝐉𝐮𝐬𝐭 𝐃𝐞𝐯𝐏𝐚𝐫𝐬𝐢 & 𝐂𝐨𝐟𝐟𝐞𝐞</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
